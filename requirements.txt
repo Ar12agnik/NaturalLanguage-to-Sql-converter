@@ -1,0 +1,6 @@
+langchain-huggingface
+langchain-openrouter
+python-dotenv
+mysql-connector-python
+scikit-learn
+numpy
